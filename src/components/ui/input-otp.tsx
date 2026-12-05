@@ -10,6 +10,9 @@ const InputOTP = React.forwardRef<
 >(({ className, containerClassName, ...props }, ref) => (
 	<OTPInput
 		ref={ref}
+		// Codes copied from an email often carry spaces, tabs or line breaks
+		// between the characters; drop them so the whole code lands in the slots.
+		pasteTransformer={(pasted) => pasted.replace(/[\s-]/g, "")}
 		containerClassName={cn(
 			"flex items-center gap-2 has-[:disabled]:opacity-50",
 			containerClassName,

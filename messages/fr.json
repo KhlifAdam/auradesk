@@ -1496,11 +1496,12 @@
 		},
 		"passwordReset": {
 			"languageName": "Français",
-			"subject": "Votre code de réinitialisation AuraDesk",
+			"subject": "{otp} est votre code de réinitialisation AuraDesk",
 			"preheader": "Votre code de réinitialisation est {otp}",
 			"heading": "Réinitialisez votre mot de passe",
 			"intro": "Saisissez le code de vérification ci-dessous pour choisir un nouveau mot de passe pour votre compte AuraDesk.",
 			"expires": "Ce code expire dans {minutes} minutes.",
+			"copyHint": "Double-cliquez ou appuyez longuement sur le code pour le sélectionner, puis copiez-le.",
 			"ignore": "Vous n'êtes pas à l'origine de cette demande ? Vous pouvez ignorer cet e-mail : votre mot de passe ne changera pas.",
 			"text": "Votre code de réinitialisation AuraDesk est {otp}. Il expire dans {minutes} minutes. Si vous n'êtes pas à l'origine de cette demande, ignorez cet e-mail."
 		},
@@ -1551,11 +1552,12 @@
 		},
 		"emailVerification": {
 			"languageName": "Français",
-			"subject": "Votre code de vérification AuraDesk",
+			"subject": "{otp} est votre code de vérification AuraDesk",
 			"preheader": "Votre code de vérification est {otp}",
 			"heading": "Vérifiez votre e-mail",
 			"intro": "Utilisez le code ci-dessous pour confirmer cette adresse sur votre compte AuraDesk.",
 			"expires": "Ce code expire dans {minutes} minutes.",
+			"copyHint": "Double-cliquez ou appuyez longuement sur le code pour le sélectionner, puis copiez-le.",
 			"ignore": "Vous n'avez rien demandé ? Ignorez simplement cet e-mail.",
 			"text": "Votre code de vérification AuraDesk est {otp}. Il expire dans {minutes} minutes."
 		},

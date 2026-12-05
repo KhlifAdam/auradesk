@@ -1,6 +1,7 @@
 "use client";
 
 import { zodResolver } from "@hookform/resolvers/zod";
+import { REGEXP_ONLY_DIGITS } from "input-otp";
 import { ArrowLeft, Loader2 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -108,6 +109,7 @@ export function ResetPasswordForm({
 								<FormControl>
 									<InputOTP
 										maxLength={OTP_LENGTH}
+										pattern={REGEXP_ONLY_DIGITS}
 										readOnly={isSubmitting}
 										{...field}
 									>

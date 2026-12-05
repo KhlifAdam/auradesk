@@ -8,19 +8,21 @@ export interface OtpCopy {
 	heading: string;
 	intro: string;
 	expires: string;
+	copyHint: string;
 	ignore: string;
 	text: string;
 }
 
-/** One box per digit, like the code input in the app. */
-function codeBoxes(otp: string) {
-	const cells = [...otp]
-		.map(
-			(digit) =>
-				`<td style="padding:0 3px;"><div style="width:40px;height:54px;line-height:54px;text-align:center;font-family:${MAIL_DISPLAY_FONT};font-size:26px;font-weight:700;color:${c.accent};background:${c.inset};border:1px solid ${c.border};border-radius:12px;">${digit}</div></td>`,
-		)
-		.join("");
-	return `<table role="presentation" cellspacing="0" cellpadding="0" align="center" style="margin:0 auto 28px;"><tr>${cells}</tr></table>`;
+/**
+ * The code as one piece of text, so copying it gives exactly "123456"
+ * (a box per digit made clients copy tabs or line breaks between digits).
+ * Letter spacing keeps it easy to read; `user-select: all` makes one tap
+ * select the whole code where the client supports it.
+ */
+function codeBlock(otp: string, hint: string) {
+	const code = `<span style="display:inline-block;padding:14px 22px 14px 32px;font-family:${MAIL_DISPLAY_FONT};font-size:30px;line-height:36px;font-weight:700;letter-spacing:10px;color:${c.accent};background:${c.inset};border:1px solid ${c.border};border-radius:14px;user-select:all;-webkit-user-select:all;">${otp}</span>`;
+	return `<div style="margin:0 0 10px;text-align:center;">${code}</div>
+			<p style="margin:0 0 28px;font-size:12px;line-height:18px;color:${c.subtle};text-align:center;">${hint}</p>`;
 }
 
 /** A one-time code email in the recipient's language. */
@@ -31,7 +33,7 @@ export function otpEmail(
 	expiresInMinutes: number,
 ): Pick<MailMessage, "subject" | "text" | "html"> {
 	return {
-		subject: copy.subject,
+		subject: copy.subject.replace("{otp}", otp),
 		text: copy.text
 			.replace("{otp}", otp)
 			.replace("{minutes}", String(expiresInMinutes)),
@@ -41,7 +43,7 @@ export function otpEmail(
 			content: `
 			<h1 style="margin:0 0 12px;font-family:${MAIL_DISPLAY_FONT};font-size:24px;line-height:32px;font-weight:700;letter-spacing:-0.4px;color:${c.text};text-align:center;">${copy.heading}</h1>
 			<p style="margin:0 0 32px;font-size:15px;line-height:24px;color:${c.muted};text-align:center;">${copy.intro}</p>
-			${codeBoxes(otp)}
+			${codeBlock(otp, copy.copyHint)}
 			<p style="margin:0 0 28px;font-size:14px;line-height:22px;color:${c.text};text-align:center;">${copy.expires.replace("{minutes}", `<strong style="color:${c.accent};">${expiresInMinutes}</strong>`)}</p>
 			<div style="height:1px;line-height:1px;font-size:0;background:${c.border};margin:0 0 20px;">&nbsp;</div>
 			<p style="margin:0;font-size:13px;line-height:20px;color:${c.subtle};text-align:center;">${copy.ignore}</p>`,
