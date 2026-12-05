@@ -1,5 +1,6 @@
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
+import { ScrollToTopButton } from "@/components/shared/scroll-to-top-button";
 import { siteFontVariables } from "@/lib/public-site/fonts";
 import { cn } from "@/lib/utils";
 import type { SiteData } from "@/services/public-site/types";
@@ -19,6 +20,10 @@ export async function SiteRenderer({ site }: { site: SiteData }) {
 	const { design, i18n, studio } = site;
 	const { palette, Component } = TEMPLATE_REGISTRY[design.template];
 	const messages = await getMessages({ locale: i18n.locale });
+	const t = await getTranslations({
+		locale: i18n.locale,
+		namespace: "PublicSite.controls",
+	});
 
 	return (
 		<NextIntlClientProvider
@@ -44,6 +49,10 @@ export async function SiteRenderer({ site }: { site: SiteData }) {
 				)}
 			>
 				<Component site={site} />
+				<ScrollToTopButton
+					label={t("backToTop")}
+					className="site-glass site-fg site-border shadow-lg hover:site-accent-bg hover:site-accent-border"
+				/>
 			</SiteShell>
 		</NextIntlClientProvider>
 	);

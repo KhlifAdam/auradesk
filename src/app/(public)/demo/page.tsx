@@ -36,9 +36,10 @@ export default async function DemoPage({
 	);
 
 	return (
-		<>
+		// Lifts the site's "back to top" arrow above the floating demo bar.
+		<div className="flex flex-1 flex-col [--floating-bar-offset:3.75rem]">
 			<SiteRenderer site={site} />
 			<DemoBar template={template} />
-		</>
+		</div>
 	);
 }

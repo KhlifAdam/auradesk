@@ -918,7 +918,8 @@
 			"language": "Langue",
 			"toLight": "Passer en mode clair",
 			"toDark": "Passer en mode sombre",
-			"clientArea": "Espace client"
+			"clientArea": "Espace client",
+			"backToTop": "Retour en haut"
 		},
 		"booking": {
 			"cta": "Demander une réservation",
@@ -1382,6 +1383,7 @@
 		}
 	},
 	"Home": {
+		"backToTop": "Retour en haut",
 		"badge": "La plateforme des photographes et de leurs clients",
 		"titleLine1": "Chaque instant",
 		"titleLine2": "raconte une histoire,",

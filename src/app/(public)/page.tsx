@@ -5,6 +5,7 @@ import { HomeFinalCta } from "@/components/home/home-final-cta";
 import { HomeHeader } from "@/components/home/home-header";
 import { HomeHero } from "@/components/home/home-hero";
 import { HowItWorks } from "@/components/home/how-it-works";
+import { ScrollToTopButton } from "@/components/shared/scroll-to-top-button";
 import { SpaceBackdrop } from "@/components/shared/space-backdrop";
 import { BRAND_NAME } from "@/lib/brand";
 
@@ -33,6 +34,11 @@ export default async function HomePage() {
 			<footer className="mx-auto max-w-6xl border-t border-border px-5 py-8 text-center text-[11px] text-muted-foreground">
 				{t("copyright", { brand: BRAND_NAME, year: new Date().getFullYear() })}
 			</footer>
+
+			<ScrollToTopButton
+				label={t("backToTop")}
+				className="border-border bg-background/80 text-foreground shadow-luminous hover:border-primary/50 hover:bg-primary hover:text-primary-foreground"
+			/>
 		</main>
 	);
 }

@@ -918,7 +918,8 @@
 			"language": "Language",
 			"toLight": "Switch to light mode",
 			"toDark": "Switch to dark mode",
-			"clientArea": "Client area"
+			"clientArea": "Client area",
+			"backToTop": "Back to top"
 		},
 		"booking": {
 			"cta": "Request a booking",
@@ -1382,6 +1383,7 @@
 		}
 	},
 	"Home": {
+		"backToTop": "Back to top",
 		"badge": "The platform for photographers and their clients",
 		"titleLine1": "Every moment",
 		"titleLine2": "holds its own story,",
