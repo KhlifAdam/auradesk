@@ -797,11 +797,11 @@
 			"description": "Ce site n'est pas encore publié. Revenez très vite."
 		},
 		"demo": {
-			"studioName": "Atelier Lumière",
-			"tagline": "Photographie de mariage et de portrait intemporelle",
-			"city": "Lyon",
-			"country": "France",
-			"bio": "Je suis photographe et vidéaste, et je crois que les meilleures images naissent quand personne ne pose. Depuis plus de dix ans, je raconte des mariages, des familles et des marques avec un regard calme et naturel.\n\nChaque séance est une collaboration : nous échangeons, nous préparons, puis je me fais discret pour laisser les vrais moments se dérouler.",
+			"studioName": "Adam Khlif Studio",
+			"tagline": "Photographie de mariage, de portrait et d'événement à Sfax",
+			"city": "Sfax",
+			"country": "Tunisie",
+			"bio": "Je suis Adam Khlif, photographe et vidéaste basé à Sfax, en Tunisie. Je crois que les meilleures images naissent quand personne ne pose : je raconte des mariages, des familles et des marques avec un regard calme et naturel, de Sfax à Djerba et partout dans le pays.\n\nChaque séance est une collaboration : nous échangeons, nous préparons, puis je me fais discret pour laisser les vrais moments se dérouler.",
 			"albums": {
 				"weddings": {
 					"title": "Mariages",
@@ -872,8 +872,8 @@
 					"label": "Années derrière l'objectif"
 				},
 				"s3": {
-					"value": "18",
-					"label": "Pays"
+					"value": "24",
+					"label": "Gouvernorats couverts"
 				},
 				"s4": {
 					"value": "4,9/5",
@@ -883,17 +883,17 @@
 			"testimonials": {
 				"t1": {
 					"quote": "Nous revivons notre mariage à chaque fois que nous ouvrons l'album. Toutes les émotions sont là, même celles que nous n'avions pas vues ce jour-là.",
-					"author": "Sarah & Karim",
-					"role": "Mariés à Hammamet"
+					"author": "Yasmine & Mehdi",
+					"role": "Mariés à Sfax"
 				},
 				"t2": {
 					"quote": "Calme, discret et incroyablement créatif. Les portraits de notre nouvelle collection ont dépassé tout ce que nous imaginions.",
-					"author": "Leïla Ben Salah",
+					"author": "Rania Ellouze",
 					"role": "Directrice artistique"
 				},
 				"t3": {
 					"quote": "Livré à temps, parfaitement organisé, et les photos de famille ont fait pleurer de joie ma grand-mère.",
-					"author": "Youssef Trabelsi",
+					"author": "Mohamed Frikha",
 					"role": "Séance en famille"
 				}
 			},
@@ -1264,17 +1264,17 @@
 			"items": {
 				"maya": {
 					"quote": "AuraDesk m'a rendu mes dimanches. Mes clients se sentent choyés, et je reprends enfin le contrôle.",
-					"name": "Maya Chen",
+					"name": "Amira Jaziri",
 					"role": "Photographe de mariage"
 				},
 				"theo": {
 					"quote": "C'est le premier outil qui comprend à la fois l'art et le business de notre métier.",
-					"name": "Theo Martins",
+					"name": "Karim Mansouri",
 					"role": "Réalisateur commercial"
 				},
 				"nina": {
 					"quote": "Nos réservations ont bondi presque immédiatement. Chaque contact reflète enfin notre marque.",
-					"name": "Nina Ross",
+					"name": "Nour Haddad",
 					"role": "Studio de portrait"
 				}
 			}
