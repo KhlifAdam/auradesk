@@ -59,7 +59,7 @@ const PACKAGES = [
 		price: 2800,
 		minutes: 600,
 		featured: false,
-		cover: ["weddings", 8],
+		cover: ["weddings", 7],
 	},
 	{
 		key: "film",

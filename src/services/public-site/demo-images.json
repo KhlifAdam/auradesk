@@ -1,10 +1,10 @@
 {
 	"weddings": [
 		{
-			"key": "demo/v2/weddings/01.jpg",
+			"key": "demo/v2/weddings/04.jpg",
 			"width": 2000,
-			"height": 1335,
-			"source": "https://commons.wikimedia.org/wiki/File:Wedding_smile_at_sunset_(Unsplash).jpg"
+			"height": 1125,
+			"source": "https://commons.wikimedia.org/wiki/File:Wedding_couple_hug_on_cliff_(Unsplash).jpg"
 		},
 		{
 			"key": "demo/v2/weddings/02.jpg",
@@ -17,12 +17,6 @@
 			"width": 2000,
 			"height": 1334,
 			"source": "https://commons.wikimedia.org/wiki/File:Bride_holds_wedding_bands_(Unsplash).jpg"
-		},
-		{
-			"key": "demo/v2/weddings/04.jpg",
-			"width": 2000,
-			"height": 1125,
-			"source": "https://commons.wikimedia.org/wiki/File:Wedding_couple_hug_on_cliff_(Unsplash).jpg"
 		},
 		{
 			"key": "demo/v2/weddings/05.jpg",
